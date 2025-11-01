@@ -45,6 +45,10 @@ class Pila:
     def clear(self):
         # vacía la lista de nodos
         self.array = []
+        
+    
+    def count (self):
+        return len(self.array)
 
     # método para buscar un nodo por su ID
     def contains(self, id_a_buscar):
